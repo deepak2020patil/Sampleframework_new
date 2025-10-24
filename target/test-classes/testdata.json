@@ -1,0 +1,66 @@
+{
+  "users": [
+    {
+      "username": "testUser1",
+      "password": "ENCRYPTED_PASSWORD_1",
+      "role": "admin"
+    },
+    {
+      "username": "testUser2",
+      "password": "ENCRYPTED_PASSWORD_2",
+      "role": "user"
+    }
+  ],
+  "apiTestData": {
+    "baseUrl": "https://api.example.com",
+    "endpoints": {
+      "getUser": "/users/{id}",
+      "createUser": "/users",
+      "updateUser": "/users/{id}",
+      "deleteUser": "/users/{id}"
+    },
+    "headers": {
+      "Content-Type": "application/json",
+      "Accept": "application/json",
+      "Authorization": "Basic ENCRYPTED_AUTH_TOKEN"
+    },
+    "testCases": [
+      {
+        "id": 1,
+        "description": "Get User Details",
+        "endpoint": "/users/1",
+        "method": "GET",
+        "expectedStatus": 200
+      },
+      {
+        "id": 2,
+        "description": "Create a New User",
+        "endpoint": "/users",
+        "method": "POST",
+        "body": {
+          "name": "John Doe",
+          "email": "johndoe@example.com",
+          "role": "user"
+        },
+        "expectedStatus": 201
+      }
+    ]
+  },
+  "uiTestData": {
+    "loginPage": {
+      "url": "https://example.com/login",
+      "validCredentials": {
+        "username": "testUser1",
+        "password": "ENCRYPTED_PASSWORD_1"
+      },
+      "invalidCredentials": {
+        "username": "invalidUser",
+        "password": "invalidPass"
+      }
+    },
+    "dashboardPage": {
+      "expectedTitle": "Dashboard - Example App",
+      "widgets": ["Recent Orders", "User Stats", "Notifications"]
+    }
+  }
+}

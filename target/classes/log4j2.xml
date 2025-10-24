@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="INFO">
+    <Properties>
+        <!-- Define log file paths -->
+        <Property name="LOG_DIR">${sys:user.dir}/logs</Property>
+        <Property name="LOG_FILE">${LOG_DIR}/framework.log</Property>
+        <Property name="ALLURE_LOG">${LOG_DIR}/allure.log</Property>
+
+        <!-- Log Level Configuration -->
+        <Property name="LOG_LEVEL">INFO</Property>
+    </Properties>
+
+    <Appenders>
+        <!-- Console Appender (Logs in Terminal) -->
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %c{1} - %msg%n" />
+        </Console>
+
+        <!-- File Appender (Logs saved to framework.log) -->
+        <RollingFile name="FileLogger" fileName="${LOG_FILE}" filePattern="${LOG_DIR}/framework-%d{yyyy-MM-dd}.log.gz">
+            <PatternLayout>
+                <Pattern>%d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %c{1} - %msg%n</Pattern>
+            </PatternLayout>
+            <Policies>
+                <TimeBasedTriggeringPolicy />
+            </Policies>
+        </RollingFile>
+
+        <!-- Allure Log Appender (Captures logs separately for Allure Reports) -->
+        <RollingFile name="AllureLogger" fileName="${ALLURE_LOG}" filePattern="${LOG_DIR}/allure-%d{yyyy-MM-dd}.log.gz">
+            <PatternLayout>
+                <Pattern>%d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %c{1} - %msg%n</Pattern>
+            </PatternLayout>
+            <Policies>
+                <TimeBasedTriggeringPolicy />
+            </Policies>
+        </RollingFile>
+    </Appenders>
+
+    <Loggers>
+        <!-- Root Logger (Logs everything at INFO level or higher) -->
+        <Root level="${LOG_LEVEL}">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="FileLogger"/>
+            <AppenderRef ref="AllureLogger"/>
+        </Root>
+    </Loggers>
+</Configuration>

@@ -1,0 +1,20 @@
+2025-10-24 16:13:24 [main] INFO  BaseTest - Initializing test suite...
+2025-10-24 16:13:24 [main] INFO  BaseTest - Configuration file loaded successfully.
+2025-10-24 16:13:24 [main] INFO  BaseTest - Initializing WebDriver for browser: chrome
+2025-10-24 16:13:30 [main] INFO  BaseTest - WebDriver initialized successfully.
+2025-10-24 16:13:30 [main] INFO  JsonUtils - Successfully loaded JSON file: D:\Automation Work\PRC_Framework\src/test/resources/testdata.json
+2025-10-24 16:13:31 [main] INFO  ExcelUtils - Successfully loaded Excel file: D:\Automation Work\PRC_Framework\src/test/resources/testdata.xlsx
+2025-10-24 16:13:31 [main] INFO  BaseTest - Test setup completed.
+2025-10-24 16:13:31 [main] INFO  DashboardTest - Launching Dashboard...
+2025-10-24 16:13:31 [main] INFO  ConfigReader - Config file loaded successfully.
+2025-10-24 16:13:51 [main] INFO  BaseTest - WebDriver session terminated after test
+2025-10-24 16:14:28 [main] INFO  BaseTest - Initializing test suite...
+2025-10-24 16:14:28 [main] INFO  BaseTest - Configuration file loaded successfully.
+2025-10-24 16:14:28 [main] INFO  BaseTest - Initializing WebDriver for browser: chrome
+2025-10-24 16:14:30 [main] INFO  BaseTest - WebDriver initialized successfully.
+2025-10-24 16:14:30 [main] INFO  JsonUtils - Successfully loaded JSON file: D:\Automation Work\PRC_Framework\src/test/resources/testdata.json
+2025-10-24 16:14:31 [main] INFO  ExcelUtils - Successfully loaded Excel file: D:\Automation Work\PRC_Framework\src/test/resources/testdata.xlsx
+2025-10-24 16:14:31 [main] INFO  BaseTest - Test setup completed.
+2025-10-24 16:14:31 [main] INFO  DashboardTest - Launching Dashboard...
+2025-10-24 16:14:31 [main] INFO  ConfigReader - Config file loaded successfully.
+2025-10-24 16:14:36 [main] INFO  BaseTest - WebDriver session terminated after test

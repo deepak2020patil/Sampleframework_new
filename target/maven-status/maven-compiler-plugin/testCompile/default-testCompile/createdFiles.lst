@@ -1,0 +1,4 @@
+APITests\UserAPITest.class
+UITests\DashboardTest.class
+APITests\AuthAPITest.class
+UITests\LoginTest.class
